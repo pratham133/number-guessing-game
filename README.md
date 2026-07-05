@@ -1,37 +1,37 @@
 # 🎲 Number Guessing Game
 
-A beginner-friendly **Number Guessing Game** built using **Python**.
+A beginner-friendly **Number Guessing Game** built with **Python**.
 
-The game challenges players to guess a randomly generated number within a limited number of attempts. It also includes multiple difficulty levels, replay functionality, input validation, and a clean menu-driven interface.
+This project challenges players to guess a randomly generated secret number within a limited number of attempts. It features multiple difficulty levels, replay functionality, input validation, and a clean menu-driven interface.
 
-This project was built as part of my Python learning journey while focusing on writing **clean, readable, and well-structured code** rather than simply making the program work.
+The primary goal of this project was not only to learn Python syntax but also to practice writing **clean, readable, and well-structured code** following fundamental software engineering principles.
 
 ---
 
-## 🚀 Features
+# ✨ Features
 
 - 🎮 Menu-driven interface
-- 🎯 Random number generation
+- 🎯 Random secret number generation
 - ⚙️ Three difficulty levels
   - 😊 Easy (15 Attempts)
   - 😎 Medium (10 Attempts)
   - 💀 Hard (5 Attempts)
-- 🔁 Replay system
-- 📖 Rules section
-- 🛡️ Input validation using `try-except`
-- 📊 Game information screen
-- ✨ Clean and beginner-friendly code structure
+- 📊 Game Information Screen
+- 📖 Rules Section
+- 🔁 Replay System
+- 🛡️ Input Validation using `try-except`
+- ✨ Clean and Modular Code Structure
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```text
-Number-Guessing-Game/
+number-guessing-game/
 │
-├── main.py
+├── number_guessing_game.py
 ├── README.md
-├── LICENSE
+├── .gitignore
 └── screenshots/
     ├── 01-welcome-screen.png
     ├── 02-main-menu.png
@@ -45,82 +45,114 @@ Number-Guessing-Game/
 
 ---
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
 - Python 3
-- VS Code
+- Visual Studio Code
 - Git
 - GitHub
 
 ---
 
-## ▶️ How to Run
+# ▶️ Getting Started
 
-1. Clone the repository
+## Clone the Repository
 
 ```bash
-git clone https://github.com/pratham133/Number-Guessing-Game.git
+git clone https://github.com/pratham133/number-guessing-game.git
 ```
 
-2. Navigate to the project folder
+## Navigate to the Project
 
 ```bash
-cd Number-Guessing-Game
+cd number-guessing-game
 ```
 
-3. Run the program
+## Run the Game
 
 ```bash
-python main.py
+python number_guessing_game.py
 ```
 
 ---
 
-## 🧠 Python Concepts Practiced
+# 🧠 Python Concepts Practiced
 
 - Variables
 - Constants
 - Functions
-- Parameters & Return Values
-- Conditional Statements (`if`, `elif`, `else`)
-- Loops (`while`)
-- Exception Handling (`try-except`)
-- User Input Validation
+- Parameters
+- Return Values
+- Conditional Statements
+- While Loops
+- Exception Handling
+- Input Validation
 - Random Module
 - Global Variables
-- Clean Code Principles
 - Function Decomposition
+- Clean Code Principles
 
 ---
 
-## 🎯 Future Improvements
+# 📸 Screenshots
 
-Although this project is intentionally kept simple, possible future improvements include:
+## 🎲 Welcome Screen
 
-- Save high scores
-- Timer mode
-- Custom number range
-- GUI version using Tkinter or PyQt
-
----
-
-## 📸 Screenshots
-
-### Welcome Screen
 ![Welcome Screen](screenshots/01-welcome-screen.png)
 
-### Main Menu
+---
+
+## 🏠 Main Menu
+
 ![Main Menu](screenshots/02-main-menu.png)
 
-### Gameplay
+---
+
+## ⚙️ Difficulty Selection
+
+![Difficulty Selection](screenshots/03-difficulty-selection.png)
+
+---
+
+## 📊 Game Information
+
+![Game Information](screenshots/04-game-information.png)
+
+---
+
+## 🎮 Gameplay
+
 ![Gameplay](screenshots/05-gameplay.png)
 
-### Winning Screen
+---
+
+## 🎉 Winning Screen
+
 ![Winning Screen](screenshots/06-winning-screen.png)
 
 ---
 
-## 👨‍💻 Author
+## 💀 Game Over
+
+![Game Over](screenshots/07-game-over.png)
+
+---
+
+## 📖 Rules
+
+![Rules](screenshots/08-rules.png)
+
+---
+
+# 🎯 Project Goal
+
+This project was intentionally kept simple to strengthen my understanding of Python fundamentals while practicing clean coding and software development best practices.
+
+Rather than continuously adding features, the focus was on completing a polished beginner-friendly application.
+
+---
+
+# 👨‍💻 Author
 
 **Pratham Pasi**
 
@@ -128,8 +160,8 @@ GitHub: https://github.com/pratham133
 
 ---
 
-## ⭐ If you like this project
+# ⭐ Support
 
-If you found this project helpful, consider giving it a ⭐ on GitHub.
+If you enjoyed this project or found it helpful, consider giving it a ⭐ on GitHub.
 
 It motivates me to continue learning and building more Python projects.
